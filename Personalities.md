@@ -10,7 +10,8 @@ Here's the list of other personalities, that are distinct and have enough materi
 7. Bender (the son of 790, Futurama)
 8. Claptrap (just because he's annoying)
 9. Computer (from Star Trek)
-
+10. 792 (also from [Lexx](https://lexx.fandom.com/wiki/792))
+11. 793 (family-friendly version of 790, responds to 790)
 
 ***
 A part of a leaked (?) Darth Vader system prompt from Fortnite is posted:
